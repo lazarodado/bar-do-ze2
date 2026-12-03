@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dejota Pizzaria: pizza para entrega e retirada no Jardim Novo Embu</title>
+  <meta name="description" content="Peça pizza pelo WhatsApp na Dejota Pizzaria, no Jardim Novo Embu, em Embu das Artes. Cardápio, área e tempo de entrega, horário e retirada.">
+  <meta name="theme-color" content="#2b1b14">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Dejota Pizzaria">
+  <meta property="og:title" content="Dejota Pizzaria: pizza para entrega e retirada no Jardim Novo Embu">
+  <meta property="og:description" content="Peça pizza pelo WhatsApp. Entrega ou retirada, cardápio e horário.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap" rel="stylesheet">
+
+  <!-- Tailwind v4 direto no navegador. Para produção, dá pra compilar o CSS depois. -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
+  <style type="text/tailwindcss">
+    /* Três cores só: vermelho de molho, tom de massa, marrom de forno. */
+    @theme {
+      --color-molho: #a3231a;
+      --color-trigo: #f2e2bd;
+      --color-carvao: #2b1b14;
+      --font-titulo: "Alfa Slab One", Georgia, serif;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background-color: var(--color-trigo);
+      color: var(--color-carvao);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      padding-bottom: 6rem;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+    section[id] { scroll-margin-top: 4.5rem; }
+    :focus-visible { outline: 3px solid var(--color-molho); outline-offset: 3px; }
+    .fundo-escuro :focus-visible { outline-color: var(--color-trigo); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Dejota Pizzaria",
+    "servesCuisine": "Pizza",
+    "telephone": "+5511914019613",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "R. Constelação, 85",
+      "addressLocality": "Embu das Artes",
+      "addressRegion": "SP",
+      "postalCode": "06840-090",
+      "addressCountry": "BR"
+    }
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="sticky top-0 z-40 border-b-2 border-carvao bg-trigo">
+    <div class="mx-auto flex h-16 max-w-5xl items-center justify-between gap-3 px-4">
+      <a href="#topo" class="font-titulo text-xl leading-none">Dejota Pizzaria</a>
+      <a data-wa="Oi! Quero pedir uma pizza pra hoje. Pode me passar o cardápio e o tempo de entrega?"
+         href="https://wa.me/5511914019613" target="_blank" rel="noopener noreferrer"
+         class="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-molho bg-molho px-5 text-base font-bold text-trigo">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+        Pedir
+      </a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== TOPO ===== -->
+    <section id="topo" class="mx-auto grid max-w-5xl gap-8 px-4 pb-12 pt-8 md:grid-cols-2 md:items-center md:gap-12 md:py-16">
+      <div>
+        <h1 class="font-titulo text-5xl leading-[1.02] sm:text-6xl md:text-7xl">Pizza quente no jantar de hoje.</h1>
+        <p class="mt-5 max-w-md text-lg">
+          Dejota Pizzaria, no Jardim Novo Embu, em Embu das Artes. Você manda o pedido pelo WhatsApp, a gente confirma o tempo e a pizza vai pro forno. Entrega ou retirada.
+        </p>
+        <p class="mt-5 max-w-md border-l-4 border-molho pl-4">
+          <strong>O que a casa faz melhor:</strong> [O QUE ELE FAZ MELHOR QUE OS VIZINHOS]
+        </p>
+        <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+          <a data-wa="Oi! Quero pedir uma pizza pra hoje. Pode me passar o cardápio e o tempo de entrega?"
+             href="https://wa.me/5511914019613" target="_blank" rel="noopener noreferrer"
+             class="inline-flex min-h-14 items-center justify-center gap-2 rounded-full border-2 border-molho bg-molho px-7 text-lg font-bold text-trigo">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+            Pedir pelo WhatsApp
+          </a>
+          <a href="#cardapio" class="inline-flex min-h-14 items-center justify-center rounded-full border-2 border-carvao px-7 text-lg font-bold">Ver os sabores</a>
+        </div>
+      </div>
+
+      <figure role="img" aria-label="Pizza saindo do forno na Dejota Pizzaria"
+              class="relative m-0 aspect-[4/3] overflow-hidden border-2 border-carvao bg-trigo text-carvao md:aspect-square">
+        <span class="absolute inset-0 flex items-center justify-center p-4 text-center text-sm font-bold">AJUSTAR: foto real<br>fotos/pizza-saindo-forno.jpg</span>
+        <img src="fotos/pizza-saindo-forno.jpg" alt="" width="800" height="800" fetchpriority="high"
+             class="absolute inset-0 size-full object-cover" onerror="this.remove()">
+        <figcaption class="absolute inset-x-0 bottom-0 bg-carvao px-3 py-2 text-sm text-trigo">Pizza saindo do forno, aqui na cozinha.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== OS TRÊS MEDOS ===== -->
+    <section aria-labelledby="titulo-promessas" class="mx-auto max-w-5xl px-4 py-12">
+      <h2 id="titulo-promessas" class="font-titulo text-3xl md:text-4xl">O que todo mundo pergunta antes de pedir</h2>
+      <dl class="mt-8 grid gap-8 md:grid-cols-3">
+        <div class="border-t-2 border-carvao pt-4">
+          <dt class="font-titulo text-2xl">Vai chegar fria?</dt>
+          <dd class="mt-2">A pizza sai do forno e vai direto pra caixa. [AJUSTAR: como a pizza chega até você, com moto própria da casa? caixa térmica? quantos minutos entre o forno e a sua porta?]</dd>
+        </div>
+        <div class="border-t-2 border-carvao pt-4">
+          <dt class="font-titulo text-2xl">Vai demorar?</dt>
+          <dd class="mt-2">Você pergunta o tempo antes de fechar o pedido. A média de entrega é [TEMPO MEDIO DE ENTREGA]. Sexta e sábado a casa lota: pede cedo.</dd>
+        </div>
+        <div class="border-t-2 border-carvao pt-4">
+          <dt class="font-titulo text-2xl">Vai vir igual à foto?</dt>
+          <dd class="mt-2">As fotos aqui são da nossa cozinha, não de banco de imagem. [AJUSTAR: o que a casa faz quando o pedido vem diferente, refaz? troca?]</dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- ===== PROVA: FOTOS REAIS ===== -->
+    <section aria-labelledby="titulo-prova" class="fundo-escuro bg-molho text-trigo">
+      <div class="mx-auto max-w-5xl px-4 py-12">
+        <h2 id="titulo-prova" class="font-titulo text-3xl md:text-4xl">Foto de verdade, tirada aqui</h2>
+        <p class="mt-3 max-w-xl text-lg">O que a casa faz melhor: [O QUE ELE FAZ MELHOR QUE OS VIZINHOS]</p>
+        <div class="mt-8 grid grid-cols-2 gap-3 md:gap-4">
+          <figure role="img" aria-label="Pizza recém saída do forno"
+                  class="relative col-span-2 m-0 aspect-video overflow-hidden border-2 border-carvao bg-trigo text-carvao">
+            <span class="absolute inset-0 flex items-center justify-center p-4 text-center text-sm font-bold">AJUSTAR: foto real<br>fotos/pizza-saindo-forno.jpg</span>
+            <img src="fotos/pizza-saindo-forno.jpg" alt="" loading="lazy" width="1200" height="675" class="absolute inset-0 size-full object-cover" onerror="this.remove()">
+            <figcaption class="absolute inset-x-0 bottom-0 bg-carvao px-3 py-2 text-sm text-trigo">Saindo do forno.</figcaption>
+          </figure>
+          <figure role="img" aria-label="Pizzaiolo preparando a pizza"
+                  class="relative m-0 aspect-square overflow-hidden border-2 border-carvao bg-trigo text-carvao">
+            <span class="absolute inset-0 flex items-center justify-center p-4 text-center text-sm font-bold">AJUSTAR: foto real<br>fotos/pizzaiolo-preparando.jpg</span>
+            <img src="fotos/pizzaiolo-preparando.jpg" alt="" loading="lazy" width="600" height="600" class="absolute inset-0 size-full object-cover" onerror="this.remove()">
+            <figcaption class="absolute inset-x-0 bottom-0 bg-carvao px-3 py-2 text-sm text-trigo">Quem prepara.</figcaption>
+          </figure>
+          <figure role="img" aria-label="Fachada da Dejota Pizzaria"
+                  class="relative m-0 aspect-square overflow-hidden border-2 border-carvao bg-trigo text-carvao">
+            <span class="absolute inset-0 flex items-center justify-center p-4 text-center text-sm font-bold">AJUSTAR: foto real<br>fotos/fachada-dejota.jpg</span>
+            <img src="fotos/fachada-dejota.jpg" alt="" loading="lazy" width="600" height="600" class="absolute inset-0 size-full object-cover" onerror="this.remove()">
+            <figcaption class="absolute inset-x-0 bottom-0 bg-carvao px-3 py-2 text-sm text-trigo">Onde buscar.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CARDÁPIO ===== -->
+    <section id="cardapio" aria-labelledby="titulo-cardapio" class="mx-auto max-w-5xl px-4 py-12">
+      <h2 id="titulo-cardapio" class="font-titulo text-3xl md:text-4xl">Sabores</h2>
+      <p class="mt-3 text-lg">Pizza grande, em média R$ [PRECO MEDIO DA PIZZA GRANDE]. O valor de cada sabor a gente confirma no WhatsApp na hora do pedido.</p>
+      <p class="mt-1 text-sm">[AJUSTAR: troque pela lista real de sabores e ingredientes da casa]</p>
+
+      <ul id="lista-sabores" class="mt-6 md:grid md:grid-cols-2 md:gap-x-12">
+        <li data-sabor="Mussarela" class="flex items-center justify-between gap-4 border-b-2 border-dotted border-carvao py-4">
+          <div><h3 class="text-xl font-bold">Mussarela</h3><p>Molho de tomate, mussarela e orégano.</p></div>
+        </li>
+        <li data-sabor="Calabresa" class="flex items-center justify-between gap-4 border-b-2 border-dotted border-carvao py-4">
+          <div><h3 class="text-xl font-bold">Calabresa</h3><p>Calabresa fatiada, cebola e mussarela.</p></div>
+        </li>
+        <li data-sabor="Portuguesa" class="flex items-center justify-between gap-4 border-b-2 border-dotted border-carvao py-4">
+          <div><h3 class="text-xl font-bold">Portuguesa</h3><p>Presunto, ovo, cebola, ervilha, azeitona e mussarela.</p></div>
+        </li>
+        <li data-sabor="Frango com catupiry" class="flex items-center justify-between gap-4 border-b-2 border-dotted border-carvao py-4">
+          <div><h3 class="text-xl font-bold">Frango com catupiry</h3><p>Frango desfiado, catupiry e mussarela.</p></div>
+        </li>
+        <li data-sabor="Marguerita" class="flex items-center justify-between gap-4 border-b-2 border-dotted border-carvao py-4">
+          <div><h3 class="text-xl font-bold">Marguerita</h3><p>Mussarela, tomate fatiado e manjericão.</p></div>
+        </li>
+        <li data-sabor="Quatro queijos" class="flex items-center justify-between gap-4 border-b-2 border-dotted border-carvao py-4">
+          <div><h3 class="text-xl font-bold">Quatro queijos</h3><p>Mussarela, provolone, parmesão e catupiry.</p></div>
+        </li>
+        <li data-sabor="Napolitana" class="flex items-center justify-between gap-4 border-b-2 border-dotted border-carvao py-4">
+          <div><h3 class="text-xl font-bold">Napolitana</h3><p>Mussarela, tomate, parmesão e orégano.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===== ENTREGA E RETIRADA ===== -->
+    <section id="entrega" aria-labelledby="titulo-entrega" class="fundo-escuro bg-carvao text-trigo">
+      <div class="mx-auto max-w-5xl px-4 py-12">
+        <h2 id="titulo-entrega" class="font-titulo text-3xl md:text-4xl">Entrega e retirada</h2>
+        <dl class="mt-6 max-w-2xl">
+          <div class="border-b-2 border-dotted border-trigo py-4">
+            <dt class="font-bold">Tempo de entrega</dt>
+            <dd>Em média [TEMPO MEDIO DE ENTREGA].</dd>
+          </div>
+          <div class="border-b-2 border-dotted border-trigo py-4">
+            <dt class="font-bold">Bairros que a gente atende</dt>
+            <dd>[AJUSTAR: bairros que a entrega cobre]</dd>
+          </div>
+          <div class="border-b-2 border-dotted border-trigo py-4">
+            <dt class="font-bold">Taxa de entrega</dt>
+            <dd>[AJUSTAR: taxa de entrega por bairro]</dd>
+          </div>
+          <div class="py-4">
+            <dt class="font-bold">Quer buscar? A retirada é aqui</dt>
+            <dd>
+              R. Constelação, 85 - Jardim Novo Embu, Embu das Artes/SP, CEP 06840-090.
+              <a href="https://www.google.com/maps/search/?api=1&query=R.%20Constela%C3%A7%C3%A3o%2C%2085%20-%20Jardim%20Novo%20Embu%2C%20Embu%20das%20Artes%2FSP%2C%20CEP%2006840-090"
+                 target="_blank" rel="noopener noreferrer" class="font-bold underline underline-offset-4">Abrir no mapa</a>
+            </dd>
+          </div>
+        </dl>
+        <a data-wa="Oi! Vocês entregam no meu bairro? Moro em: "
+           href="https://wa.me/5511914019613" target="_blank" rel="noopener noreferrer"
+           class="mt-4 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full border-2 border-trigo bg-trigo px-7 text-lg font-bold text-carvao sm:w-auto">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+          Perguntar se entrega no meu bairro
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== HORÁRIO ===== -->
+    <section id="horario" aria-labelledby="titulo-horario" class="mx-auto max-w-5xl px-4 py-12">
+      <h2 id="titulo-horario" class="font-titulo text-3xl md:text-4xl">Horário</h2>
+      <p class="mt-4 text-2xl font-bold">[HORARIO DE FUNCIONAMENTO]</p>
+      <p class="mt-4 max-w-xl text-lg">A maior parte dos pedidos vem à noite. Sexta e sábado a casa lota: manda o pedido cedo que a gente organiza o forno.</p>
+    </section>
+
+    <!-- ===== PEDIDO NO WHATSAPP ===== -->
+    <section id="pedido" aria-labelledby="titulo-pedido" class="mx-auto max-w-5xl px-4 pb-16 pt-4">
+      <h2 id="titulo-pedido" class="font-titulo text-3xl md:text-4xl">Monte o pedido aqui</h2>
+      <p class="mt-3 max-w-xl text-lg">Escolhe, toca no botão e a mensagem abre no WhatsApp já escrita. É só apertar enviar.</p>
+
+      <div class="mt-6 max-w-xl">
+        <div class="border-2 border-dashed border-carvao p-5">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <label class="block font-bold">Sabor
+              <select id="f-sabor" class="mt-1 min-h-12 w-full border-2 border-carvao bg-trigo px-3 text-base text-carvao"></select>
+            </label>
+            <label class="block font-bold">Tamanho
+              <!-- AJUSTAR: tamanhos que a casa realmente vende -->
+              <select id="f-tamanho" class="mt-1 min-h-12 w-full border-2 border-carvao bg-trigo px-3 text-base text-carvao">
+                <option>Grande</option>
+                <option>Média</option>
+              </select>
+            </label>
+          </div>
+
+          <fieldset class="mt-4">
+            <legend class="font-bold">Como você quer</legend>
+            <div class="mt-1 grid grid-cols-2 gap-3">
+              <label class="flex min-h-12 cursor-pointer items-center justify-center rounded-full border-2 border-carvao font-bold has-[:checked]:bg-carvao has-[:checked]:text-trigo has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-molho">
+                <input type="radio" name="modo" value="Entrega" checked class="sr-only">Entrega
+              </label>
+              <label class="flex min-h-12 cursor-pointer items-center justify-center rounded-full border-2 border-carvao font-bold has-[:checked]:bg-carvao has-[:checked]:text-trigo has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-molho">
+                <input type="radio" name="modo" value="Retirada" class="sr-only">Retirada
+              </label>
+            </div>
+          </fieldset>
+
+          <label id="bloco-endereco" class="mt-4 block font-bold">Endereço de entrega
+            <input id="f-endereco" type="text" autocomplete="street-address" placeholder="Rua, número e bairro"
+                   class="mt-1 min-h-12 w-full border-2 border-carvao bg-trigo px-3 text-base text-carvao">
+          </label>
+
+          <label class="mt-4 block font-bold">Alguma observação?
+            <input id="f-obs" type="text" placeholder="Ex.: sem cebola, troco pra 100"
+                   class="mt-1 min-h-12 w-full border-2 border-carvao bg-trigo px-3 text-base text-carvao">
+          </label>
+
+          <a id="enviar-pedido" href="https://wa.me/5511914019613" target="_blank" rel="noopener noreferrer"
+             class="mt-6 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full border-2 border-molho bg-molho px-7 text-lg font-bold text-trigo">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+            Enviar pedido no WhatsApp
+          </a>
+        </div>
+
+        <p class="mt-6">Prefere conversar antes?</p>
+        <a data-wa="Oi! Queria tirar uma dúvida antes de pedir."
+           href="https://wa.me/5511914019613" target="_blank" rel="noopener noreferrer"
+           class="mt-2 inline-flex min-h-11 items-center justify-center gap-2 rounded-full border-2 border-current px-5 text-base font-bold">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+          Falar direto com a gente
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="fundo-escuro bg-carvao text-trigo">
+    <div class="mx-auto max-w-5xl px-4 py-10">
+      <p class="font-titulo text-2xl">Dejota Pizzaria</p>
+      <address class="mt-3 not-italic">R. Constelação, 85 - Jardim Novo Embu, Embu das Artes/SP, CEP 06840-090</address>
+      <p class="mt-1">WhatsApp:
+        <a data-wa="Oi! Quero pedir uma pizza pra hoje. Pode me passar o cardápio e o tempo de entrega?"
+           href="https://wa.me/5511914019613" target="_blank" rel="noopener noreferrer"
+           class="font-bold underline underline-offset-4">(11) 91401-9613</a>
+      </p>
+      <p class="mt-6 text-sm">© <span id="ano">2026</span> Dejota Pizzaria</p>
+    </div>
+  </footer>
+
+  <!-- ===== BARRA FIXA NO CELULAR ===== -->
+  <div class="fixed inset-x-0 bottom-0 z-50 border-t-2 border-carvao bg-trigo px-4 pt-3 pb-[calc(0.75rem_+_env(safe-area-inset-bottom))] md:hidden">
+    <a data-wa="Oi! Quero pedir uma pizza pra hoje. Pode me passar o cardápio e o tempo de entrega?"
+       href="https://wa.me/5511914019613" target="_blank" rel="noopener noreferrer"
+       class="inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-full border-2 border-molho bg-molho px-7 text-lg font-bold text-trigo">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 shrink-0" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+      Pedir pelo WhatsApp
+    </a>
+  </div>
+
+  <script>
+    // AJUSTAR: 55 + DDD + número, só dígitos
+    var WHATSAPP = "5511914019613";
+    var wa = function (msg) {
+      return "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg);
+    };
+
+    // Botões com mensagem pronta
+    document.querySelectorAll("[data-wa]").forEach(function (a) {
+      a.href = wa(a.getAttribute("data-wa"));
+    });
+
+    // Cada sabor ganha seu botão "Pedir" e entra na lista do formulário
+    var selSabor = document.getElementById("f-sabor");
+    document.querySelectorAll("#lista-sabores [data-sabor]").forEach(function (li) {
+      var nome = li.getAttribute("data-sabor");
+
+      var opt = document.createElement("option");
+      opt.textContent = nome;
+      selSabor.appendChild(opt);
+
+      var a = document.createElement("a");
+      a.href = wa("Oi! Quero uma pizza de " + nome + ". Pode confirmar o tempo de entrega?");
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = "Pedir";
+      a.setAttribute("aria-label", "Pedir pizza de " + nome + " no WhatsApp");
+      a.className = "inline-flex min-h-11 shrink-0 items-center justify-center rounded-full border-2 border-current px-5 text-base font-bold";
+      li.appendChild(a);
+    });
+
+    // Monta a mensagem do pedido conforme o cliente escolhe
+    var selTam = document.getElementById("f-tamanho");
+    var inEnd = document.getElementById("f-endereco");
+    var inObs = document.getElementById("f-obs");
+    var blocoEnd = document.getElementById("bloco-endereco");
+    var botao = document.getElementById("enviar-pedido");
+    var modos = document.querySelectorAll('input[name="modo"]');
+
+    function modoAtual() {
+      var escolhido = document.querySelector('input[name="modo"]:checked');
+      return escolhido ? escolhido.value : "Entrega";
+    }
+
+    function atualizar() {
+      var modo = modoAtual();
+      blocoEnd.hidden = modo !== "Entrega";
+
+      var linhas = [
+        "Oi! Quero fazer um pedido:",
+        "",
+        "Pizza: " + selTam.value + " de " + selSabor.value,
+        "Como: " + modo
+      ];
+      if (modo === "Entrega") {
+        linhas.push("Endereço: " + (inEnd.value.trim() || "(passo aqui no chat)"));
+      }
+      if (inObs.value.trim()) {
+        linhas.push("Obs: " + inObs.value.trim());
+      }
+      linhas.push("", "Pode confirmar o tempo?");
+      botao.href = wa(linhas.join("\n"));
+    }
+
+    [selSabor, selTam, inEnd, inObs].forEach(function (el) {
+      el.addEventListener("input", atualizar);
+    });
+    modos.forEach(function (m) { m.addEventListener("change", atualizar); });
+    atualizar();
+
+    document.getElementById("ano").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
